@@ -1,0 +1,13 @@
+Cython==0.29.13
+h5py==3.13.0
+joblib==1.4.2
+matplotlib==3.9.4
+numpy==1.26.4
+Pillow==8.3.2
+plyfile==1.1
+scipy==1.13.1
+tensorboardX==2.6.2.2
+torch==1.13.1
+tqdm==4.67.1
+trimesh==4.6.6
+scikit-learn==1.6.1
